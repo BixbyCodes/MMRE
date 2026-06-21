@@ -1,0 +1,31 @@
+# Dataset & images (not tracked — too large, competition data)
+hackerrank-orchestrate-june26/
+claims/
+cache/
+
+# Runtime output
+logs/
+*.log
+test_out.csv
+output_gemini*.csv
+code.zip
+chat_transcript.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Env / secrets
+.env
+.env.*
+*.key
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
